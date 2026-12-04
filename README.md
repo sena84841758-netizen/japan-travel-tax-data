@@ -39,7 +39,7 @@ It does not try to be complete. See **Coverage** below.
 
 ## Sources
 
-Three documents. The names below are exactly the `source.name` values used in the data files:
+Three documents. The names below are copied exactly from the data files.
 
 - **National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026** — the Q&A for tax-free shops. Most records in `tax-free.json` come from here.
 - **National Tax Agency, FAQ on the online export confirmation at departure** — the departure-side procedure.
