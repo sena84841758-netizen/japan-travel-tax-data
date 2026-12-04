@@ -1,0 +1,255 @@
+{
+  "lastVerified": "2026-11-10",
+  "rules": [
+    {
+      "id": "check-at-departure-lobby-before-bag-drop",
+      "statement": "The check is done at a tax-free procedure terminal in the international departure lobby, before baggage check-in.",
+      "source": {
+        "name": "National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026",
+        "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026006-152_01.pdf",
+        "question": "Q32, notes 1 and 3"
+      },
+      "verified": "2026-11-10"
+    },
+    {
+      "id": "all-items-in-hand-at-check",
+      "statement": "When you present your passport, you must still have every tax-free item you bought with you.",
+      "source": {
+        "name": "National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026",
+        "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026006-152_01.pdf",
+        "question": "Q32, notes 1 and 3"
+      },
+      "verified": "2026-11-10"
+    },
+    {
+      "id": "no-check-after-baggage-checked",
+      "statement": "You cannot do the procedure once your checked baggage has gone.",
+      "source": {
+        "name": "National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026",
+        "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026006-152_01.pdf",
+        "question": "Q32, notes 1 and 3"
+      },
+      "verified": "2026-11-10"
+    },
+    {
+      "id": "check-takes-seconds",
+      "statement": "Officially, reading the passport and returning a result takes a few seconds.",
+      "source": {
+        "name": "National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026",
+        "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026006-152_01.pdf",
+        "question": "Q32 note 3"
+      },
+      "verified": "2026-11-10"
+    },
+    {
+      "id": "consumed-goods-not-at-terminal",
+      "statement": "If you no longer hold all or part of the goods because you have consumed them, you must not use the terminal.",
+      "source": {
+        "name": "National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026",
+        "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026006-152_01.pdf",
+        "question": "Q32, notes 1, 2 and 6"
+      },
+      "verified": "2026-11-10"
+    },
+    {
+      "id": "purchase-must-be-registered-at-till",
+      "statement": "The airport step only confirms a purchase that was already registered against your passport at the till.",
+      "source": {
+        "name": "National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026",
+        "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026006-152_01.pdf",
+        "question": "Q32, notes 1, 2 and 6"
+      },
+      "verified": "2026-11-10"
+    },
+    {
+      "id": "unprocessed-record-shown-90-days",
+      "statement": "A record you have not processed yet is only shown for 90 days from purchase.",
+      "source": {
+        "name": "National Tax Agency, FAQ on the online export confirmation at departure",
+        "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/format/002/onlinetetsuzuki/faqjpn.htm",
+        "question": "Q3-3 to Q3-5 and Q7-1 to Q7-6"
+      },
+      "verified": "2026-11-10"
+    },
+    {
+      "id": "consumables-leave-unconsumed",
+      "statement": "If it is a consumable, it has to leave Japan unconsumed.",
+      "source": {
+        "name": "National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026",
+        "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026006-152_01.pdf",
+        "question": "Q39"
+      },
+      "verified": "2026-11-10"
+    },
+    {
+      "id": "non-consumables-may-be-used",
+      "statement": "If it is anything else, you can use it in Japan — the National Tax Agency says so directly: even if you have been using a non-consumable in Japan up to the point you depart, as long as it is ultimately taken out of the country, you can still receive the customs check.",
+      "source": {
+        "name": "National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026",
+        "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026006-152_01.pdf",
+        "question": "Q39"
+      },
+      "verified": "2026-11-10"
+    },
+    {
+      "id": "consumables-definition",
+      "statement": "The Q&A names three kinds and leaves the category open: food and drink, medicines, cosmetics, and other consumables.",
+      "source": {
+        "name": "National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026",
+        "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026006-152_01.pdf",
+        "question": "Q39"
+      },
+      "verified": "2026-11-10"
+    },
+    {
+      "id": "consumed-go-to-customs-counter",
+      "statement": "If you have consumed all or part of a consumable, the Q&A tells you to skip the tax-free terminal and tell a customs officer at the counter instead.",
+      "source": {
+        "name": "National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026",
+        "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026006-152_01.pdf",
+        "question": "Q38, Q39 and Q40"
+      },
+      "verified": "2026-11-10"
+    },
+    {
+      "id": "consumed-purchase-record-cancelled",
+      "statement": "On the shop's side, the purchase record is cancelled — the shop sends cancellation data for it.",
+      "source": {
+        "name": "National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026",
+        "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026006-152_01.pdf",
+        "question": "Q38, Q39 and Q40"
+      },
+      "verified": "2026-11-10"
+    },
+    {
+      "id": "consumed-nothing-collected",
+      "statement": "Nothing is collected from you: you paid the tax at the till, and the purchase simply stays an ordinary taxed one.",
+      "source": {
+        "name": "National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026",
+        "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026006-152_01.pdf",
+        "question": "Q38, Q39 and Q40"
+      },
+      "verified": "2026-11-10"
+    },
+    {
+      "id": "not-checked-item-by-item",
+      "statement": "Customs does not check item by item.",
+      "source": {
+        "name": "National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026",
+        "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026006-152_01.pdf",
+        "question": "Q37"
+      },
+      "verified": "2026-11-10"
+    },
+    {
+      "id": "checked-per-purchase-record",
+      "statement": "Customs checks one purchase record at a time, and a purchase record is one sale — in practice, one receipt.",
+      "source": {
+        "name": "National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026",
+        "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026006-152_01.pdf",
+        "question": "Q37"
+      },
+      "verified": "2026-11-10"
+    },
+    {
+      "id": "one-missing-item-fails-receipt",
+      "statement": "If even a single item on one receipt is not with you, every item on it fails, including the ones you still have.",
+      "source": {
+        "name": "National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026",
+        "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026006-152_01.pdf",
+        "question": "Q37"
+      },
+      "verified": "2026-11-10"
+    },
+    {
+      "id": "discarded-packaging-identification",
+      "statement": "If you separate packaging that is part of the item from its contents, or throw away packaging that carries the details identifying the item — a model number, for instance — customs may not be able to identify it as something bought at a tax-free shop.",
+      "source": {
+        "name": "National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026",
+        "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026006-152_01.pdf",
+        "question": "Q39, note"
+      },
+      "verified": "2026-11-10"
+    },
+    {
+      "id": "unidentified-item-check",
+      "statement": "If customs cannot identify an item as something bought at a tax-free shop, you may not be able to get the check.",
+      "source": {
+        "name": "National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026",
+        "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026006-152_01.pdf",
+        "question": "Q39, note"
+      },
+      "verified": "2026-11-10"
+    },
+    {
+      "id": "refund-by-shop-or-third-party",
+      "statement": "The shop may carry out the refund itself, or contract the job to a third party — an approved transmission operator, in the Q&A's terms.",
+      "source": {
+        "name": "National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026",
+        "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026006-152_01.pdf",
+        "question": "Q57"
+      },
+      "verified": "2026-12-04"
+    },
+    {
+      "id": "no-legal-rules-on-refund-method",
+      "statement": "The consumption tax legislation does not set any rules whatsoever on how the refund procedure is carried out.",
+      "source": {
+        "name": "National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026",
+        "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026006-152_01.pdf",
+        "question": "Q57, note"
+      },
+      "verified": "2026-12-04"
+    },
+    {
+      "id": "refund-method-examples",
+      "statement": "The Q&A gives four examples of how a refund might reach you: bank transfer, credit card, payment through an app, and cash inside the departure airport after the customs check.",
+      "source": {
+        "name": "National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026",
+        "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026006-152_01.pdf",
+        "question": "Q57, note"
+      },
+      "verified": "2026-12-04"
+    },
+    {
+      "id": "refund-before-customs-not-prohibited",
+      "statement": "The refund normally follows the customs confirmation, but paying before it is not prohibited.",
+      "source": {
+        "name": "National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026",
+        "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026006-152_01.pdf",
+        "question": "Q57, note"
+      },
+      "verified": "2026-12-04"
+    },
+    {
+      "id": "early-refund-loss-borne-by-shop",
+      "statement": "If a shop or its operator pays early and the traveller then does not clear the customs check, the shop cannot claim the exemption, and carries that loss itself.",
+      "source": {
+        "name": "National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026",
+        "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026006-152_01.pdf",
+        "question": "Q57, note"
+      },
+      "verified": "2026-12-04"
+    },
+    {
+      "id": "shop-keeps-exemption-if-record-kept",
+      "statement": "If the shop has kept the customs confirmation record, it keeps its tax exemption — whether or not the traveller was ever paid.",
+      "source": {
+        "name": "National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026",
+        "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026006-152_01.pdf",
+        "question": "Q59"
+      },
+      "verified": "2026-12-04"
+    },
+    {
+      "id": "unpaid-refund-as-miscellaneous-income",
+      "statement": "Where the refund cannot be made for a reason on the traveller's side, and the contract between the parties makes the refund unnecessary, the shop books the tax amount as miscellaneous income.",
+      "source": {
+        "name": "National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026",
+        "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026006-152_01.pdf",
+        "question": "Q59"
+      },
+      "verified": "2026-12-04"
+    }
+  ]
+}

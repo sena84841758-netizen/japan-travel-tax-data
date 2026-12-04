@@ -1,0 +1,51 @@
+{
+  "fees": [
+    {
+      "id": "departure-tax",
+      "nameEn": "International Tourist Tax",
+      "nameJa": "国際観光旅客税",
+      "currency": "JPY",
+      "unit": "per departure, per person",
+      "rates": [
+        {
+          "amount": 3000,
+          "ruleType": "standard",
+          "effectiveFrom": "2026-07-01",
+          "basis": "departure_date",
+          "conditionEn": "Applies to departures from Japan on or after 1 July 2026."
+        },
+        {
+          "amount": 1000,
+          "ruleType": "transitional",
+          "basis": "contract_date_and_fixed_departure_date",
+          "conditionEn": "Applies where the transport contract was concluded before 1 July 2026 AND the departure date was fixed before that date.",
+          "exceptionsEn": [
+            "Open tickets or coupon tickets where the departure date is fixed on or after 1 July 2026",
+            "Where the departure date is changed on or after 1 July 2026",
+            "Where the contract terms provide for the tax to be collected separately from the fare"
+          ],
+          "noteJa": "「運送契約が締結された日」は、旅客と国際旅客運送事業者との間で運送契約が成立した日。旅行会社との旅行契約の契約日とは異なる場合がある。"
+        }
+      ],
+      "liability": {
+        "scopeEn": "Travellers departing Japan who receive departure confirmation, regardless of nationality",
+        "outOfScope": ["Crew members", "Deportees and persons transferred under the international transfer of sentenced persons scheme", "Deep-sea fishery workers", "Passengers on government ships or aircraft", "Passengers who returned to Japan without calling at a foreign port due to weather or other unavoidable reasons"],
+        "exempt": ["Transit passengers departing within 24 hours of arrival (conditions apply)", "Passengers on vessels or aircraft that called at Japan due to weather or other unavoidable reasons", "Children under 2"],
+        "taxFree": ["Foreign ambassadors and consuls (official duty only, reciprocity applies)", "State guests and equivalent (reciprocity applies)", "US Forces and UN Forces personnel (official duty only)"]
+      },
+      "transitExemptionConditions": [
+        "A single air ticket must be issued for the itinerary",
+        "The ticket must show departure within 24 hours of arrival",
+        "Does NOT apply if the airport departed from immediately before entering Japan is the same as the airport arrived at immediately after leaving Japan",
+        "Does NOT apply to transit by sea"
+      ],
+      "underTwoRule": "Age is determined as at the date of departure. Where a single ticket covers both inbound and outbound travel, age is determined as at the earliest date on which transport begins under that contract.",
+      "consumptionTax": false,
+      "collection": "Normally collected by the carrier and added to the ticket price",
+      "foreignCurrencyNote": "There is no statutory rule on the exchange rate. Carriers may collect an equivalent amount in foreign currency using a reasonable method reflecting market rates at the time of collection. Payment to the government is made in yen at 3,000 yen.",
+      "sourceUrl": "https://www.nta.go.jp/publication/pamph/kansetsu/kanko/pdf/01.pdf",
+      "sourceNameEn": "National Tax Agency, Q&A on the International Tourist Tax (revised April 2026)",
+      "lastVerified": "2026-11-09"
+    }
+  ]
+}
