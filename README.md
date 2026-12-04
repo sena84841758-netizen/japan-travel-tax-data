@@ -39,12 +39,13 @@ It does not try to be complete. See **Coverage** below.
 
 ## Sources
 
-Two documents, both published by Japan's National Tax Agency:
+Three documents, all published by Japan's National Tax Agency:
 
-- **Q&A on the export goods sales place system (refund method), July 2026** — the main Q&A for tax-free shops, 110 questions. Most records come from here.
-- **FAQ on the online export confirmation procedure** — covers the departure-side procedure.
+- **Q&A on the export goods sales place system (refund method), July 2026** — the Q&A for tax-free shops. Most records in `tax-free.json` come from here.
+- **National Tax Agency, FAQ on the online export confirmation at departure** — the departure-side procedure.
+- **National Tax Agency, Q&A on the International Tourist Tax (revised April 2026)** — the source for `fees.json`.
 
-No English-language source was used. Where a record says "may not be able to", the Japanese source says so too; it has not been hardened into "will not".
+No English-language source was used at any point. Hedged wording in these records — "may not be able to" rather than "will not" — is preserved rather than hardened into a definite statement.
 
 ## Coverage
 
