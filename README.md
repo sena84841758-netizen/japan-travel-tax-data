@@ -39,9 +39,9 @@ It does not try to be complete. See **Coverage** below.
 
 ## Sources
 
-Three documents, all published by Japan's National Tax Agency:
+Three documents. The names below are exactly the `source.name` values used in the data files:
 
-- **Q&A on the export goods sales place system (refund method), July 2026** — the Q&A for tax-free shops. Most records in `tax-free.json` come from here.
+- **National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026** — the Q&A for tax-free shops. Most records in `tax-free.json` come from here.
 - **National Tax Agency, FAQ on the online export confirmation at departure** — the departure-side procedure.
 - **National Tax Agency, Q&A on the International Tourist Tax (revised April 2026)** — the source for `fees.json`.
 
