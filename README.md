@@ -37,6 +37,8 @@ It does not try to be complete. See **Coverage** below.
 
 `lastVerified` at the top of the file is the oldest `verified` date among the rules. Each rule carries its own.
 
+Each `statement` is written to stand on its own, so it may be worded differently from the sentence on the site that it corresponds to. The claim itself is unchanged.
+
 ## Sources
 
 Three documents. The names below are copied exactly from the data files.
