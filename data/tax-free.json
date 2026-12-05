@@ -162,24 +162,14 @@
       "verified": "2026-11-10"
     },
     {
-      "id": "discarded-packaging-identification",
-      "statement": "If you separate packaging that is part of the item from its contents, or throw away packaging that carries the details identifying the item — a model number, for instance — customs may not be able to identify it as something bought at a tax-free shop.",
+      "id": "packaging-and-identification",
+      "statement": "If you separate packaging that forms part of the tax-free item, such as a box or a bag, from its contents, or if you discard packaging that displays details sufficient to identify the item, such as a model number, customs may be unable to establish that the item is one bought at a tax-free shop, and you may not be able to receive the customs confirmation for taking it out of the country.",
       "source": {
         "name": "National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026",
         "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026006-152_01.pdf",
         "question": "Q39, note"
       },
-      "verified": "2026-11-10"
-    },
-    {
-      "id": "unidentified-item-check",
-      "statement": "If customs cannot identify an item as something bought at a tax-free shop, you may not be able to get the check.",
-      "source": {
-        "name": "National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026",
-        "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026006-152_01.pdf",
-        "question": "Q39, note"
-      },
-      "verified": "2026-11-10"
+      "verified": "2026-12-05"
     },
     {
       "id": "refund-by-shop-or-third-party",
@@ -250,6 +240,56 @@
         "question": "Q59"
       },
       "verified": "2026-12-04"
+    },
+    {
+      "id": "detail-field-mandatory-over-1m",
+      "statement": "Where an item's unit price excluding tax is ¥1,000,000 or more, the shop must complete a purchase record field giving details sufficient to identify the item.",
+      "source": {
+        "name": "National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026",
+        "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026006-152_01.pdf",
+        "question": "Q95"
+      },
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "identifying-details-content",
+      "statement": "The details sufficient to identify an item are a combination suited to the item of its specific name, brand name, model number, features such as shape or colour, and whether it comes with an appraisal certificate, an identification certificate or a guarantee; for an item carrying a serial number, such as a watch, the serial number is added in a field of its own.",
+      "source": {
+        "name": "National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026",
+        "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026006-152_01.pdf",
+        "question": "Q95"
+      },
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "identical-items-separate-lines",
+      "statement": "Two identical items at a unit price of ¥1,000,000 or more cannot share one line in the purchase record. Each needs its own entry, so that customs can confirm each one separately.",
+      "source": {
+        "name": "National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026",
+        "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026006-152_01.pdf",
+        "question": "Q96"
+      },
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "detail-field-optional-under-1m",
+      "statement": "Where an item's unit price excluding tax is below ¥1,000,000, the detail field is optional.",
+      "source": {
+        "name": "National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026",
+        "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026006-152_01.pdf",
+        "question": "Q97"
+      },
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "product-name-must-identify",
+      "statement": "Whatever the price, if the product name and the rest of the record do not let customs identify the item, the product name itself can be treated as not having been set.",
+      "source": {
+        "name": "National Tax Agency, Q&A on the export goods sales place system (refund method), July 2026",
+        "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026006-152_01.pdf",
+        "question": "Q97"
+      },
+      "verified": "2026-12-05"
     }
   ]
 }

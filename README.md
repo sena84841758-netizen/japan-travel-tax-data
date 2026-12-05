@@ -12,7 +12,7 @@ It does not try to be complete. See **Coverage** below.
 
 ## Files
 
-- `data/tax-free.json` — 25 rules on the tax-free shopping scheme
+- `data/tax-free.json` — 29 rules on the tax-free shopping scheme
 - `data/fees.json` — departure tax
 
 ## Schema
